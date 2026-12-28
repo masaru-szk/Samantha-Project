@@ -26,15 +26,16 @@ ROS_STATIC_PEERS=
 | `43`–`45` | Isolated offline LLM benchmark trials | Kept separate from live inputs during automated evaluation |
 | `47` | Isolated local creative/media organs | Local audio playback & image review nodes |
 | `83` | Samantha Domino simulation trials | Strictly isolated from real organs during mock validation |
-| `84` | Samantha Call standby trials | Isolated wake-word standby testing |
+| `84` | Samantha Call standby trials | Isolated wake-word standby & single-trial handoff testing |
+| `96` | Offline lab observation & MCAP readback only | File-scoped `rosbag2` verification only; discovery off, no live DDS publisher or actuator subscriber |
 
 ---
 
 ## 3. Topic Naming Convention（トピック命名規約）
 
-All Samantha topics use lowercase ASCII under the `/samantha/` prefix:
+All operational Samantha topics use lowercase ASCII under the `/samantha/` prefix:
 
-### Issue #1 (Verified & Active)
+### Issue #1 (Published & Active)
 | Topic | ROS 2 Message Type | Payload Format | Purpose |
 |---|---|---|---|
 | `/samantha/text` | `std_msgs/msg/String` | Plain UTF-8 text | General Issue #1 CLI talker/listener text exchange |
@@ -50,6 +51,16 @@ All Samantha topics use lowercase ASCII under the `/samantha/` prefix:
 | `/samantha/input/speech` | `std_msgs/msg/String` | Plain UTF-8 text | Issue #7 (Local ASR) |
 | `/samantha/music/*`, `/samantha/image/*` | `std_msgs/msg/String` | JSON (`cmd`, `state`, `emergency_stop`) | Issue #8 (Creative Organs) |
 | `/samantha/call/*` | `std_msgs/msg/String` | JSON (`wake`, `stop`, `heartbeat`) | Issue #9 (Samantha Call) |
+
+### Offline Research Observation Only (File-Scoped, Non-Executable / 観測・照合専用)
+| Topic | Type | Format | Safety Boundary |
+|---|---|---|---|
+| `/sc_lab/v1/synthetic_observations` | `std_msgs/msg/String` | JSON (`executable: false`, synthetic prompt/reply/label) | **Offline MCAP file readback only (`ROS_DOMAIN_ID=96`).** Must never be replayed via `ros2 bag play` onto live `/samantha/*` domains or connected to any actuator, model, or approval handler. |
+
+> **Rule on Offline Observation Bags（オフライン記録バッグの運用禁止則）**:
+> - Synthetic MCAP archives are written and verified via file-only `rosbag2` reader/writer calls for reproducibility checks.
+> - Timestamps in `CPU-v1` offline archives are reconstructed post-hoc from serialized durations and do **not** represent live ROS 2 transport latency.
+> - **Never** re-publish synthetic approval/rejection labels or historical AI replies to operational nodes.
 
 ---
 

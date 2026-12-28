@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 578" width="1120" height="578" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 578" width="1120" height="578" role="img" aria-labelledby="road-ja-title road-ja-desc" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+  <title id="road-ja-title">Build Your Own Samantha — 段階的公開ロードマップ（暫定）</title>
+  <desc id="road-ja-desc">研究室での実証状況とGitHub公開状況を分離した段階的ロードマップです。第1号（ROS 2デジタル神経系）は公開済（v0.1.0-issue01）。第2号（ローカルAI比較研究）は4モデルCPU初回測定済で教材確認中（未公開）。第3・5・8号は単体・模擬実証済（未公開）。第4・6・7・9号は実験中（第9号は会話引渡し1例・手動復旧、未公開）。第10号以降は世界の共創で、毎月のローカルAI定点比較は全号と並行して継続します。</desc>
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
@@ -15,7 +17,7 @@
   <rect x="52" y="86" width="18" height="12" rx="3" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
   <text x="78" y="96" font-size="11.5" font-weight="700" fill="#0f766e">第1号：GitHub 公開済（v0.1.0-issue01）</text>
   <rect x="466" y="86" width="18" height="12" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
-  <text x="492" y="96" font-size="11.5" font-weight="700" fill="#b45309">第2号：次回予告 — ローカルAI比較研究（未公開・これから測定）</text>
+  <text x="492" y="96" font-size="11.5" font-weight="700" fill="#b45309">第2号：研究室CPU初回測定済 — 教材確認中（未公開）</text>
   <!-- Row 2 -->
   <rect x="52" y="110" width="18" height="12" rx="3" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
   <text x="78" y="120" font-size="11.2" font-weight="600" fill="#115e59">研究室で単体・模擬実証済（GitHub 未公開）</text>
@@ -35,16 +37,16 @@
   <text x="48" y="286" font-size="11" fill="#e2e8f0">・GUI不要／有料API不要</text>
   <text x="48" y="306" font-size="10" font-weight="700" fill="#99f6e4">GitHub 公開済（Release あり）</text>
 
-  <!-- 第2号（次回予告強調） -->
+  <!-- 第2号（研究室CPU初回測定済・教材確認中） -->
   <rect x="250" y="152" width="194" height="166" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="3" stroke-dasharray="6,3"/>
   <rect x="262" y="164" width="170" height="20" rx="10" fill="#d97706"/>
-  <text x="347" y="178" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">第2号・次回予告</text>
+  <text x="347" y="178" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">第2号・初回測定済</text>
   <text x="262" y="206" font-size="15" font-weight="700" fill="#92400e">ローカルAI比較研究</text>
-  <text x="262" y="225" font-size="12" font-weight="700" fill="#b45309">Ollama・Liquid AI等</text>
-  <text x="262" y="250" font-size="11" fill="#78350f">・日本語軽量モデル候補比較</text>
-  <text x="262" y="268" font-size="11" fill="#78350f">・速度/RAM/方言/意思復元</text>
-  <text x="262" y="286" font-size="11" fill="#78350f">・未実証性能は断定しない</text>
-  <text x="262" y="306" font-size="10" font-weight="700" fill="#b45309">次回公開予定・比較実験</text>
+  <text x="262" y="225" font-size="12" font-weight="700" fill="#b45309">Ollama・Qwen3・Liquid AI</text>
+  <text x="262" y="250" font-size="11" fill="#78350f">・16GB PCで4モデルCPU測定</text>
+  <text x="262" y="268" font-size="11" fill="#78350f">・継続/リセット別応答開始差</text>
+  <text x="262" y="286" font-size="11" fill="#78350f">・モデル交代と停止の境界確認</text>
+  <text x="262" y="306" font-size="10" font-weight="700" fill="#b45309">教材確認中（未公開）</text>
 
   <!-- 第3号 -->
   <rect x="464" y="152" width="194" height="166" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
@@ -116,9 +118,9 @@
   <text x="690" y="414" font-size="14.5" font-weight="700" fill="#0f172a">Samantha Call</text>
   <text x="690" y="433" font-size="12" font-weight="600" fill="#b45309">音声対話</text>
   <text x="690" y="458" font-size="11" fill="#475569">・ローカル呼びかけ待機</text>
-  <text x="690" y="476" font-size="11" fill="#475569">・マイク排他と安全解放</text>
-  <text x="690" y="494" font-size="11" fill="#475569">・対話AIへの交換可能接続</text>
-  <text x="690" y="514" font-size="10" fill="#b45309">研究実験中（未公開）</text>
+  <text x="690" y="476" font-size="11" fill="#475569">・会話引渡し1例・安全停止</text>
+  <text x="690" y="494" font-size="11" fill="#475569">・自動復帰は未検証</text>
+  <text x="690" y="514" font-size="10" fill="#b45309">引渡し1例・手動復旧（未公開）</text>
 
   <rect x="892" y="360" width="194" height="166" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4"/>
   <rect x="904" y="372" width="100" height="20" rx="10" fill="#e2e8f0"/>
@@ -143,5 +145,5 @@
   <line x1="658" y1="443" x2="676" y2="443" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
   <line x1="872" y1="443" x2="890" y2="443" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-  <text x="36" y="558" font-size="11" fill="#64748b">Learn. Connect. Experiment. Create. ｜ ※「研究実証済」はローカル研究室での実証状況であり、GitHub 公開済みとは区別しています。</text>
+  <text x="36" y="558" font-size="11" fill="#64748b">Learn. Connect. Experiment. Create. ｜ 毎月のAI定点比較は全号と並行継続。※「研究実証済」と「GitHub公開済」を分離しています。</text>
 </svg>

@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 790" width="1120" height="790" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 790" width="1120" height="790" role="img" aria-labelledby="arch-ja-title arch-ja-desc" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+  <title id="arch-ja-title">Build Your Own Samantha — 全体構想図</title>
+  <desc id="arch-ja-desc">最上部の人間（本人）が最終意思決定権を持ちます。左の感覚器官が中央のローカルROS 2デジタル神経系（第1号公開済）へ入力し、右の独立安全制御経路（赤）が本人とROS 2を直結します。下部に頭脳（ローカルAI CPU初回測定済・任意クラウドAI）、Core方針と本人管理の記憶、順序制御Samantha Domino（模擬21工程検証済）が並び、意思伝達・音声対話（引渡し1例・手動復旧）・創作器官・将来拡張へつながります。</desc>
   <defs>
     <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
@@ -59,29 +61,29 @@
   <rect x="750" y="228" width="330" height="122" rx="12" fill="#fff1f2" stroke="#be123c" stroke-width="2.4"/>
   <text x="768" y="252" font-size="14" font-weight="700" fill="#9f1239">安全制御（独立監視層）</text>
   <text x="768" y="274" font-size="12" fill="#881337">・本人確認ゲート（v0.1.1 単体検証済）</text>
-  <text x="768" y="294" font-size="12" fill="#881337">・独立停止・取消（あらゆる工程より最優先）</text>
+  <text x="768" y="294" font-size="12" fill="#881337">・独立停止・取消（AI出力に委ねない）</text>
   <text x="768" y="314" font-size="12" fill="#881337">・心拍・切断監視によるフェイルセーフ停止</text>
   <text x="768" y="334" font-size="11.5" fill="#9f1239" font-weight="600">医療機器・緊急通報装置ではありません</text>
 
   <!-- CENTER: ROS 2 -->
   <rect x="120" y="384" width="880" height="76" rx="14" fill="#0f766e" stroke="#134e4a" stroke-width="2.5"/>
   <rect x="138" y="396" width="148" height="22" rx="11" fill="#ccfbf1"/>
-  <text x="212" y="411" font-size="10.5" font-weight="700" fill="#115e59" text-anchor="middle">第1号・単体検証済</text>
+  <text x="212" y="411" font-size="10.5" font-weight="700" fill="#115e59" text-anchor="middle">第1号・公開済</text>
   <text x="580" y="418" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">ROS 2 — デジタル神経系</text>
   <text x="560" y="443" font-size="12.5" fill="#ccfbf1" text-anchor="middle">各器官を結ぶ共通通信基盤 ｜ LOCALHOST原則 ｜ Domain分離 ｜ UTF-8 / JSONトピック（/samantha/*）</text>
 
   <!-- ROW 4: BRAIN, MEMORY, DOMINO -->
   <rect x="40" y="496" width="320" height="106" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
   <text x="58" y="520" font-size="14" font-weight="700" fill="#92400e">頭脳（思考・言語）</text>
-  <text x="58" y="542" font-size="12" fill="#78350f">・ローカルAI優先：Ollama・Qwen3・Liquid AI等</text>
+  <text x="58" y="542" font-size="12" fill="#78350f">・ローカルAI優先：Qwen3・Liquid AI（CPU測定済）</text>
   <text x="58" y="562" font-size="12" fill="#78350f">・クラウドAI（任意）：Gemini API / Live</text>
-  <text x="58" y="584" font-size="11.2" fill="#92400e">実験中 — 候補生成のみ。承認なしに実行しない。</text>
+  <text x="58" y="584" font-size="11.2" fill="#92400e">文字比較初回済 — 候補のみ、承認なく実行しない。</text>
 
   <rect x="390" y="496" width="340" height="106" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
-  <text x="408" y="520" font-size="14" font-weight="700" fill="#92400e">記憶（本人管理の個人コンテキスト）</text>
-  <text x="408" y="542" font-size="12" fill="#78350f">・端末内で本人が管理する文脈・方言ノート</text>
+  <text x="408" y="520" font-size="14" font-weight="700" fill="#92400e">Core方針・記憶（本人管理）</text>
+  <text x="408" y="542" font-size="12" fill="#78350f">・共通方針と架空設定の引継ぎを確認（旧AI応答非転送）</text>
   <text x="408" y="562" font-size="12" fill="#78350f">・読み取り専用参照。その場の否定・訂正を優先</text>
-  <text x="408" y="584" font-size="11.2" fill="#92400e">実験中 — 個人情報は公開リポジトリに含めない。</text>
+  <text x="408" y="584" font-size="11.2" fill="#92400e">端末内限定。任意クラウド利用時は送信範囲を確認。</text>
 
   <rect x="760" y="496" width="320" height="106" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
   <text x="778" y="520" font-size="14" font-weight="700" fill="#115e59">順序制御 — Samantha Domino</text>
@@ -101,13 +103,13 @@
   <text x="320" y="660" font-size="13.5" font-weight="700" fill="#92400e">音声対話</text>
   <text x="320" y="679" font-size="13" font-weight="700" fill="#b45309">Samantha Call</text>
   <text x="320" y="701" font-size="11.5" fill="#78350f">・ローカル呼びかけ待機</text>
-  <text x="320" y="719" font-size="11.5" fill="#78350f">・マイク排他制御と安全な引渡し</text>
-  <text x="320" y="738" font-size="11" fill="#92400e">実験中（対話引渡し統合は将来）</text>
+  <text x="320" y="719" font-size="11.5" fill="#78350f">・会話引渡し1例・待機復帰は手動</text>
+  <text x="320" y="738" font-size="11" fill="#92400e">自動復帰は未検証（別試験）</text>
 
   <rect x="568" y="636" width="248" height="116" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
   <text x="584" y="660" font-size="13.5" font-weight="700" fill="#92400e">創作・作業器官</text>
   <text x="584" y="681" font-size="11.5" fill="#0f766e" font-weight="600">・音楽／画像ノード：単体検証済</text>
-  <text x="584" y="701" font-size="11.5" fill="#78350f">・文章・PC操作支援：実験中</text>
+  <text x="584" y="701" font-size="11.5" fill="#78350f">・事後MCAP再読照合：120/120</text>
   <text x="584" y="720" font-size="11.5" fill="#475569">・Domino 実機統合：将来構想</text>
   <text x="584" y="738" font-size="11" fill="#92400e">状態：単体検証済／統合は将来</text>
 
@@ -137,5 +139,5 @@
   <path d="M 956 602 L 956 634" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4" marker-end="url(#arrow-slate)"/>
 
   <!-- Footer -->
-  <text x="40" y="776" font-size="11" fill="#64748b">AI to Washi — Samantha Project ｜ 愛媛県今出 ｜ 2026-12-28 ｜ 非商用個人研究（試作研究であり医療機器ではありません）</text>
+  <text x="40" y="776" font-size="11" fill="#64748b">AI to Washi — Samantha Project ｜ 愛媛県今出 ｜ 2026-12-29 ｜ 非商用個人研究（試作研究であり医療機器ではありません）</text>
 </svg>

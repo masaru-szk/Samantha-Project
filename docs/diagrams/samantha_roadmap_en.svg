@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 578" width="1120" height="578" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 578" width="1120" height="578" role="img" aria-labelledby="road-en-title road-en-desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+  <title id="road-en-title">Build Your Own Samantha — Phased Publication Roadmap (Provisional)</title>
+  <desc id="road-en-desc">Phased roadmap separating lab verification from GitHub release status. Issue #1 (ROS 2 Digital Nervous System) is published (v0.1.0-issue01). Issue #2 (Local AI Study) has completed a 4-model CPU lab pilot and its materials are under review (unpublished). Issues #3, #5, and #8 are unit or mock verified in the lab (unpublished). Issues #4, #6, #7, and #9 are experimental in the lab (Issue #9 has 1 live voice handoff with manual recovery, unpublished). Issue #10+ represents future global co-creation alongside ongoing monthly local-AI tracking.</desc>
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
@@ -9,13 +11,13 @@
   <text x="36" y="38" font-size="22" font-weight="700" fill="#0f172a">Build Your Own Samantha — Phased Publication Roadmap (Provisional)</text>
   <text x="36" y="60" font-size="12.5" fill="#475569">Local research verification status and GitHub publication status are strictly separated. Order may evolve with research &amp; feedback.</text>
 
-  <!-- Legend Bar (2 rows, clear distinction between research-verified vs GitHub-published) -->
+  <!-- Legend Bar -->
   <rect x="36" y="74" width="1050" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
   <!-- Legend Row 1 -->
   <rect x="52" y="86" width="18" height="12" rx="3" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
   <text x="78" y="96" font-size="11.5" font-weight="700" fill="#0f766e">Issue #1: Published on GitHub (v0.1.0-issue01)</text>
   <rect x="466" y="86" width="18" height="12" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
-  <text x="492" y="96" font-size="11.5" font-weight="700" fill="#b45309">Issue #2: Next Preview — Local AI Comparative Study (Not Yet Published)</text>
+  <text x="492" y="96" font-size="11.5" font-weight="700" fill="#b45309">Issue #2: Lab CPU Pilot Complete — Materials Under Review (Unpublished)</text>
   <!-- Legend Row 2 -->
   <rect x="52" y="110" width="18" height="12" rx="3" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
   <text x="78" y="120" font-size="11.2" font-weight="600" fill="#115e59">Unit / Mock Verified in Lab (Not Yet on GitHub)</text>
@@ -36,16 +38,16 @@
   <text x="48" y="286" font-size="11" fill="#e2e8f0">• Zero GUI / zero paid API</text>
   <text x="48" y="306" font-size="10" font-weight="700" fill="#99f6e4">Published: v0.1.0-issue01</text>
 
-  <!-- Issue 2 (Emphasized Next Preview) -->
+  <!-- Issue 2 (Lab CPU Pilot Complete / Under Review) -->
   <rect x="250" y="152" width="194" height="166" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="3" stroke-dasharray="6,3"/>
   <rect x="262" y="164" width="170" height="20" rx="10" fill="#d97706"/>
-  <text x="347" y="178" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">ISSUE #2 • NEXT PREVIEW</text>
+  <text x="347" y="178" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">ISSUE #2 • LAB PILOT DONE</text>
   <text x="262" y="206" font-size="15" font-weight="700" fill="#92400e">Local AI Study</text>
-  <text x="262" y="225" font-size="12.5" font-weight="700" fill="#b45309">Ollama • Liquid AI etc.</text>
-  <text x="262" y="250" font-size="11" fill="#78350f">• Lightweight Japanese models</text>
-  <text x="262" y="268" font-size="11" fill="#78350f">• Speed, RAM, dialect &amp; intent</text>
-  <text x="262" y="286" font-size="11" fill="#78350f">• No unverified perf claims</text>
-  <text x="262" y="306" font-size="10" font-weight="700" fill="#b45309">Upcoming Benchmark Issue</text>
+  <text x="262" y="225" font-size="12.5" font-weight="700" fill="#b45309">Ollama • Qwen3 • Liquid AI</text>
+  <text x="262" y="250" font-size="11" fill="#78350f">• 4 models on 16 GB PC (CPU)</text>
+  <text x="262" y="268" font-size="11" fill="#78350f">• Continued vs. reset TTFT</text>
+  <text x="262" y="286" font-size="11" fill="#78350f">• Model switches &amp; stop limits</text>
+  <text x="262" y="306" font-size="10" font-weight="700" fill="#b45309">Materials Under Review</text>
 
   <!-- Issue 3 -->
   <rect x="464" y="152" width="194" height="166" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
@@ -121,9 +123,9 @@
   <text x="690" y="414" font-size="14.5" font-weight="700" fill="#0f172a">Samantha Call</text>
   <text x="690" y="433" font-size="12" font-weight="600" fill="#b45309">Voice Dialogue</text>
   <text x="690" y="458" font-size="11" fill="#475569">• Local wake-word standby</text>
-  <text x="690" y="476" font-size="11" fill="#475569">• Safe mic lock &amp; release</text>
-  <text x="690" y="494" font-size="11" fill="#475569">• Modular AI voice handoff</text>
-  <text x="690" y="514" font-size="10" fill="#b45309">Lab Experimental (Unpublished)</text>
+  <text x="690" y="476" font-size="11" fill="#475569">• 1 live handoff, safe stop</text>
+  <text x="690" y="494" font-size="11" fill="#475569">• Auto-return unverified</text>
+  <text x="690" y="514" font-size="10" fill="#b45309">1 Live Handoff / Manual Recovery</text>
 
   <!-- Issue 10+ -->
   <rect x="892" y="360" width="194" height="166" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4"/>
@@ -149,5 +151,5 @@
   <line x1="658" y1="443" x2="676" y2="443" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
   <line x1="872" y1="443" x2="890" y2="443" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-  <text x="36" y="558" font-size="11" fill="#64748b">Learn. Connect. Experiment. Create. | Note: "Lab Verified" indicates local research verification, not yet published on GitHub.</text>
+  <text x="36" y="558" font-size="11" fill="#64748b">Learn. Connect. Experiment. Create. | Monthly local-AI tracking runs in parallel across issues. "Lab Verified" is kept separate from GitHub releases.</text>
 </svg>
