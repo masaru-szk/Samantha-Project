@@ -22,7 +22,7 @@
 
 > **Legend (Color & Line Style)**:
 > - **Teal solid (`-->`)**: Unit / partial verified path（単体・部分検証済み）
-> - **Red solid (`<==>` / red nodes)**: Independent safety control path（独立安全制御経路）
+> - **Red thick solid (`<-->` in red / red nodes)**: Independent safety control path（独立安全制御経路）
 > - **Amber dashed (`-.->`)**: Experimental / in-progress path（実験中）
 > - **Slate dotted (`-.->` to gray nodes)**: Future integration / vision（将来統合・将来構想）
 
@@ -30,46 +30,47 @@
 
 ```mermaid
 flowchart TB
-    human["HUMAN (Final Decision-Maker)<br/>Intent • Selection • Approval • Rejection • Stop"]
+    human["HUMAN (Final Decision-Maker)<br>Intent - Selection - Approval - Rejection - Stop"]
 
-    subgraph input["Sensory Organs (Input)"]
+    subgraph input ["Sensory Organs (Input)"]
         kb["Keyboard [Unit Verified]"]
         mic["Mic / Local ASR [Experimental]"]
         cam["Camera / Face Switch [Experimental]"]
         extsw["External Switches [Future Vision]"]
     end
 
-    subgraph safety["Safety Control (Independent Red Safety Path)"]
+    subgraph safety ["Safety Control (Independent Red Safety Path)"]
         gate["Human Confirmation Gate [v0.1.1 Unit Verified]"]
         estop["Independent Stop / Cancel / Heartbeat Watch"]
     end
 
-    bus[["ROS 2 — Digital Nervous System [Issue #1 • Published]<br/>LOCALHOST • Domain Isolation • /samantha/* UTF-8 & JSON"]]
+    bus["ROS 2 - Digital Nervous System [Issue 1 Published]<br>LOCALHOST - Domain Isolation - /samantha/* UTF-8 and JSON"]
 
-    subgraph cognition["Cognition, Core Policy & Sequence"]
-        brain["Brain: Local AI (CPU Pilot Complete) & Optional Cloud AI [Experimental]"]
-        memory["Core Policy & User-Owned Memory [Experimental / Local Only]"]
+    subgraph cognition ["Cognition, Core Policy and Sequence"]
+        brain["Brain: Local AI (Hardware Study Done) and Optional Cloud AI [Experimental]"]
+        memory["Core Policy and User-Owned Memory [Experimental / Local Only]"]
         domino["Sequence Control: Samantha Domino [Mock 21-Step Verified / Real Integration Future]"]
     end
 
-    subgraph organs["Assistance, Dialogue & Creation (Full Integration: Future Vision)"]
+    subgraph organs ["Assistance, Dialogue and Creation (Full Integration: Future Vision)"]
         onebtn["Communication: Samantha One Button [Experimental]"]
-        call["Voice Dialogue: Samantha Call [1 Live Handoff / Manual Recovery]"]
-        create["Creation & Work: Music & Image Unit Verified / Orchestration Future"]
-        future["Future Extensions: Existing Assistive Software & External Devices [Future Vision]"]
+        voicecall["Voice Dialogue: Samantha Call [1 Live Handoff / Manual Recovery]"]
+        create["Creation and Work: Music and Image Unit Verified / Orchestration Future"]
+        future["Future Extensions: Existing Assistive Software and External Devices [Future Vision]"]
     end
+
+    human <--> safety
+    safety <--> bus
 
     human --> kb
     human -.-> mic
     human -.-> cam
     human -.-> extsw
-    human <==> safety
 
     kb --> bus
     mic -.-> bus
     cam -.-> bus
     extsw -.-> bus
-    safety <==> bus
 
     bus <-.-> brain
     bus <-.-> memory
@@ -77,24 +78,24 @@ flowchart TB
 
     brain -.-> onebtn
     onebtn -.-> human
-    bus <-.-> call
+    bus <-.-> voicecall
     domino -.-> create
     domino -.-> future
 
-    linkStyle 4 stroke:#be123c,stroke-width:3px
-    linkStyle 9 stroke:#be123c,stroke-width:3px
+    linkStyle 0 stroke:#be123c,stroke-width:3px
+    linkStyle 1 stroke:#be123c,stroke-width:3px
 
     classDef humanCls fill:#eff6ff,stroke:#1d4ed8,stroke-width:3px,color:#1e3a8a
     classDef verifiedCls fill:#f0fdfa,stroke:#0f766e,stroke-width:2px,color:#115e59
     classDef busCls fill:#0f766e,stroke:#134e4a,stroke-width:3px,color:#ffffff
-    classDef expCls fill:#fffbeb,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 3,color:#78350f
+    classDef expCls fill:#fffbeb,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 5,color:#78350f
     classDef futureCls fill:#f1f5f9,stroke:#64748b,stroke-width:2px,stroke-dasharray:2 4,color:#475569
     classDef safetyCls fill:#fff1f2,stroke:#be123c,stroke-width:2.5px,color:#881337
 
     class human humanCls
     class kb,domino verifiedCls
     class bus busCls
-    class mic,cam,brain,memory,onebtn,call,create expCls
+    class mic,cam,brain,memory,onebtn,voicecall,create expCls
     class extsw,future futureCls
     class gate,estop safetyCls
 ```
@@ -103,46 +104,47 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    human["人間（最終的な意思決定者）<br/>意思 ・ 選択 ・ 承認 ・ 拒否 ・ 停止"]
+    human["人間（最終的な意思決定者）<br>意思・選択・承認・拒否・停止"]
 
-    subgraph input["感覚器官（入力）"]
+    subgraph input ["感覚器官（入力）"]
         kb["キーボード［単体検証済］"]
         mic["マイク・音声認識［実験中］"]
         cam["カメラ・表情スイッチ［実験中］"]
         extsw["外部スイッチ［将来構想］"]
     end
 
-    subgraph safety["安全制御（独立安全制御経路・赤色実線）"]
+    subgraph safety ["安全制御（独立安全制御経路・赤色実線）"]
         gate["本人確認ゲート［v0.1.1 単体検証済］"]
         estop["独立停止・取消・切断監視"]
     end
 
-    bus[["ROS 2 — デジタル神経系［第1号・公開済］<br/>LOCALHOST原則 ・ Domain分離 ・ /samantha/* UTF-8 / JSON"]]
+    bus["ROS 2 — デジタル神経系［第1号・公開済］<br>LOCALHOST原則・Domain分離・/samantha/* UTF-8 / JSON"]
 
-    subgraph cognition["頭脳・Core方針・記憶・順序制御"]
-        brain["頭脳：ローカルAI（CPU初回測定済）／任意クラウドAI［実験中］"]
+    subgraph cognition ["頭脳・Core方針・記憶・順序制御"]
+        brain["頭脳：ローカルAI（実機比較完了）／任意クラウドAI［実験中］"]
         memory["Core方針・本人管理の記憶［実験中／端末内限定］"]
         domino["順序制御：Samantha Domino［模擬21工程検証済／実機統合は将来］"]
     end
 
-    subgraph organs["意思伝達・音声対話・創作・拡張（全体統合は将来構想）"]
+    subgraph organs ["意思伝達・音声対話・創作・拡張（全体統合は将来構想）"]
         onebtn["意思伝達：Samantha One Button［実験中］"]
-        call["音声対話：Samantha Call［引渡し1例・手動復旧］"]
+        voicecall["音声対話：Samantha Call［引渡し1例・手動復旧］"]
         create["創作・作業器官：音楽・画像 単体検証済／実機統合は将来"]
         future["将来の拡張：既存自立支援ソフト・外部機器［将来構想］"]
     end
+
+    human <--> safety
+    safety <--> bus
 
     human --> kb
     human -.-> mic
     human -.-> cam
     human -.-> extsw
-    human <==> safety
 
     kb --> bus
     mic -.-> bus
     cam -.-> bus
     extsw -.-> bus
-    safety <==> bus
 
     bus <-.-> brain
     bus <-.-> memory
@@ -150,24 +152,24 @@ flowchart TB
 
     brain -.-> onebtn
     onebtn -.-> human
-    bus <-.-> call
+    bus <-.-> voicecall
     domino -.-> create
     domino -.-> future
 
-    linkStyle 4 stroke:#be123c,stroke-width:3px
-    linkStyle 9 stroke:#be123c,stroke-width:3px
+    linkStyle 0 stroke:#be123c,stroke-width:3px
+    linkStyle 1 stroke:#be123c,stroke-width:3px
 
     classDef humanCls fill:#eff6ff,stroke:#1d4ed8,stroke-width:3px,color:#1e3a8a
     classDef verifiedCls fill:#f0fdfa,stroke:#0f766e,stroke-width:2px,color:#115e59
     classDef busCls fill:#0f766e,stroke:#134e4a,stroke-width:3px,color:#ffffff
-    classDef expCls fill:#fffbeb,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 3,color:#78350f
+    classDef expCls fill:#fffbeb,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 5,color:#78350f
     classDef futureCls fill:#f1f5f9,stroke:#64748b,stroke-width:2px,stroke-dasharray:2 4,color:#475569
     classDef safetyCls fill:#fff1f2,stroke:#be123c,stroke-width:2.5px,color:#881337
 
     class human humanCls
     class kb,domino verifiedCls
     class bus busCls
-    class mic,cam,brain,memory,onebtn,call,create expCls
+    class mic,cam,brain,memory,onebtn,voicecall,create expCls
     class extsw,future futureCls
     class gate,estop safetyCls
 ```
@@ -182,45 +184,61 @@ flowchart TB
 ```mermaid
 flowchart TB
     U["Person / 本人"]
-    S["Independent Stop / 独立停止<br/>(Never delegated to AI)"]
-    U <==> S
+    S["Independent Stop / 独立停止<br>(Never delegated to AI)"]
 
-    subgraph trackA["Trial A: Voice Handoff (SC-03F — 1 Live Trial / 音声引渡し1例)"]
-        C["Call / ローカル呼びかけ"] -.-> R["ROS 2 Domain 84 / 起動通知"]
-        R -.-> H["Mic Handoff / マイク解放・引渡し"]
-        H -.-> V["Optional Cloud Voice / 音声会話 1例"]
-        V -.-> W["Auto Return / 自動復帰は未検証<br/>(Manual recovery used)"]
+    subgraph trackA ["Trial A: Voice Handoff (SC-03F - 1 Live Trial / 音声引渡し1例)"]
+        C["Call / ローカル呼びかけ"]
+        R["ROS 2 Domain 84 / 起動通知"]
+        H["Mic Handoff / マイク解放・引渡し"]
+        V["Optional Cloud Voice / 音声会話 1例"]
+        W["Auto Return / 自動復帰は未検証<br>(Manual recovery used)"]
     end
 
-    subgraph trackB["Trial B: Local Text Pilot & Offline Replay (Local-AI-02 — Synthetic Only)"]
-        F["Synthetic Choices / 架空設定"] --> K["Core Policy / 名前・話し方・方針"]
-        M["User-Owned Memory / 実記憶権限管理<br/>(Design stage / 設計段階)"] -.-> K
-        K --> L["Local Text AI / 4 Models CPU-v1<br/>(14 prompts + 3 switches)"]
-        L --> J["Synthetic Records / 合成試験記録"]
-        J --> B["rosbag2 MCAP Offline / 事後記録<br/>(Domain 96, No Publisher)"]
-        B --> X["File Readback Match / 120件照合終了<br/>(No actuator link)"]
+    subgraph trackB ["Trial B: Local Text Study and Offline Replay (Local-AI-02 - Synthetic Only)"]
+        F["Synthetic Choices / 架空設定"]
+        K["Core Policy / 名前・話し方・方針"]
+        M["User-Owned Memory / 実記憶権限管理<br>(Design stage / 設計段階)"]
+        L["Local Text AI / 4 Models CPU-v1<br>(14 prompts + 3 switches)"]
+        J["Synthetic Records / 合成試験記録"]
+        B["rosbag2 MCAP Offline / 事後記録<br>(Domain 96, No Publisher)"]
+        X["File Readback Match / 120件照合終了<br>(No actuator link)"]
     end
 
-    subgraph trackC["Trial C: Sequence Control (Domino Phase 01 — Mock Only)"]
-        D["Samantha Domino / 模擬21工程<br/>(Domain 83, 11 mock nodes)"]
+    subgraph trackC ["Trial C: Sequence Control (Domino Phase 01 - Mock Only)"]
+        D["Samantha Domino / 模擬21工程<br>(Domain 83, 11 mock nodes)"]
     end
 
-    A["External Assistive Apps / 外部支援アプリ<br/>(ACAT, PlayAbility — Future)"] -.-> U
+    A["External Assistive Apps / 外部支援アプリ<br>(ACAT, PlayAbility - Future)"]
+
+    U <--> S
+    S <--> C
+    S <--> H
 
     U -.-> C
-    S <==> C
-    S <==> H
+    C -.-> R
+    R -.-> H
+    H -.-> V
+    V -.-> W
+
+    F --> K
+    M -.-> K
+    K --> L
+    L --> J
+    J --> B
+    B --> X
+
     S -.-> D
     K -.-> V
     D -.-> H
+    A -.-> U
 
     linkStyle 0 stroke:#be123c,stroke-width:3px
-    linkStyle 13 stroke:#be123c,stroke-width:3px
-    linkStyle 14 stroke:#be123c,stroke-width:3px
+    linkStyle 1 stroke:#be123c,stroke-width:3px
+    linkStyle 2 stroke:#be123c,stroke-width:3px
 
     classDef humanCls fill:#eff6ff,stroke:#1d4ed8,stroke-width:3px,color:#1e3a8a
     classDef verifiedCls fill:#f0fdfa,stroke:#0f766e,stroke-width:2px,color:#115e59
-    classDef expCls fill:#fffbeb,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 3,color:#78350f
+    classDef expCls fill:#fffbeb,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 5,color:#78350f
     classDef futureCls fill:#f1f5f9,stroke:#64748b,stroke-width:2px,stroke-dasharray:2 4,color:#475569
     classDef safetyCls fill:#fff1f2,stroke:#be123c,stroke-width:2.5px,color:#881337
 

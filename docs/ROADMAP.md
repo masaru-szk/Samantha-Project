@@ -26,21 +26,39 @@
 > - **Slate dotted outline (#10+)**: Future vision — **Global Co-Creation** with participants worldwide
 
 ```mermaid
-flowchart LR
-    I1["#1 ROS 2: Digital Nervous System<br/>Published (v0.1.0-issue01)"] --> I2["#2 Local AI Study<br/>Hardware Comparison Done / Materials Preparing"]
-    I2 --> I3["#3 Keyboard & Confirmation Gate<br/>Lab Unit Verified / Unpublished"]
-    I3 --> I4["#4 ROS 2 + LLM & One Button<br/>Lab Experimental / Unpublished"]
-    I4 --> I5["#5 Samantha Domino<br/>Lab Mock Verified / Unpublished"]
-    I5 --> I6["#6 Camera & Face Switch<br/>Lab Experimental / Unpublished"]
-    I6 --> I7["#7 Mic & Local ASR<br/>Lab Experimental / Unpublished"]
-    I7 --> I8["#8 Music, Image & Creative<br/>Lab Unit Verified / Unpublished"]
-    I8 --> I9["#9 Samantha Call<br/>1 Live Handoff, Manual Recovery / Unpublished"]
-    I9 --> I10["#10+ Assistive Tech &<br/>Global Co-Creation (Future)"]
+flowchart TB
+    subgraph phaseA ["Issues 1 to 5 (Foundation and Sequence Control)"]
+        direction LR
+        I1["Issue 1: ROS 2 Digital Nervous System<br>Published (v0.1.0-issue01)"]
+        I2["Issue 2: Local AI Study<br>Hardware Study Done / Materials Preparing"]
+        I3["Issue 3: Keyboard and Confirmation Gate<br>Lab Unit Verified / Unpublished"]
+        I4["Issue 4: ROS 2 + LLM and One Button<br>Lab Experimental / Unpublished"]
+        I5["Issue 5: Samantha Domino<br>Lab Mock Verified / Unpublished"]
+        I1 --> I2
+        I2 --> I3
+        I3 --> I4
+        I4 --> I5
+    end
+
+    subgraph phaseB ["Issues 6 to 10+ (Sensors, Dialogue, Creation and Global Co-Creation)"]
+        direction LR
+        I6["Issue 6: Camera and Face Switch<br>Lab Experimental / Unpublished"]
+        I7["Issue 7: Mic and Local ASR<br>Lab Experimental / Unpublished"]
+        I8["Issue 8: Music, Image and Creative<br>Lab Unit Verified / Unpublished"]
+        I9["Issue 9: Samantha Call<br>1 Live Handoff, Manual Recovery / Unpublished"]
+        I10["Issue 10+: Assistive Tech and Global Co-Creation<br>Future Vision"]
+        I6 --> I7
+        I7 --> I8
+        I8 --> I9
+        I9 --> I10
+    end
+
+    I5 --> I6
 
     classDef readyCls fill:#0f766e,stroke:#115e59,stroke-width:3px,color:#ffffff
-    classDef nextCls fill:#fffbeb,stroke:#d97706,stroke-width:3px,stroke-dasharray:6 3,color:#92400e
+    classDef nextCls fill:#fffbeb,stroke:#d97706,stroke-width:3px,stroke-dasharray:5 5,color:#92400e
     classDef labOkCls fill:#ffffff,stroke:#0f766e,stroke-width:2px,color:#115e59
-    classDef labExpCls fill:#ffffff,stroke:#b45309,stroke-width:2px,stroke-dasharray:6 3,color:#92400e
+    classDef labExpCls fill:#ffffff,stroke:#b45309,stroke-width:2px,stroke-dasharray:5 5,color:#92400e
     classDef futureCls fill:#f1f5f9,stroke:#64748b,stroke-width:2px,stroke-dasharray:2 4,color:#475569
 
     class I1 readyCls
