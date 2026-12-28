@@ -31,11 +31,11 @@ Mermaid 版（日英）および各機能の実証区分表は [`docs/ARCHITECTU
 
 ---
 
-## 2．創刊号・第1号（制作・実証完了／公開準備中）：デジタル神経系
+## 2．創刊号・第1号（公開済 — [`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)）：デジタル神経系
 
 **テーマ**：*The Digital Nervous System — Your First ROS 2 Connection*（デジタル神経系を育てよう）
 
-入口：[`issues/01-nervous-system/README.ja.md`](issues/01-nervous-system/README.ja.md)（[英語版](issues/01-nervous-system/README.md)）
+入口：[`issues/01-nervous-system/README.ja.md`](issues/01-nervous-system/README.ja.md)（[英語版](issues/01-nervous-system/README.md)） · **Release**：[`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)
 
 - Python 標準ライブラリ＋ROS 2（`rclpy`, `std_msgs`）のみ — **GUI 不要・カメラ/マイク不要・有料 API 不要**
 - `env_check.py`：Python・UTF-8 入出力・`LOCALHOST` 範囲・ROS 2 ノード生成を診断
@@ -53,7 +53,7 @@ Mermaid 版（日英）および各機能の実証区分表は [`docs/ARCHITECTU
 
 | 号数 | テーマ | 研究実証状況 | GitHub 公開状況 |
 |---|---|---|---|
-| **第1号** | **ROS 2 — デジタル神経系** | **制作・実証完了（Win 11）** | **公開準備中（`issues/01-nervous-system/`）** |
+| **第1号** | **ROS 2 — デジタル神経系** | **制作・実証完了（Win 11）** | **公開済（[`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01) · [`issues/01-nervous-system/`](issues/01-nervous-system/)）** |
 | **第2号** | **ローカルAI比較研究 — Ollama・Liquid AIなど** | **次回比較研究予定** | **次回予告（未公開）** |
 | 第3号 | キーボード入力・本人確認ゲート | 研究室で単体実証済 | 未公開 |
 | 第4号 | ROS 2とLLM・Samantha One Button | 研究室で実験中 | 未公開 |

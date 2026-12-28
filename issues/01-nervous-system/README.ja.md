@@ -1,6 +1,6 @@
 # 第1号：デジタル神経系 — 最初の ROS 2 通信
 
-**[English Version](README.md)**
+**[English Version](README.md)** · **Release**：[`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)
 
 > *Build Your Own Samantha — 今出で生まれ、世界で育つサマンサ。*
 
