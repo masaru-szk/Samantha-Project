@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 790" width="1120" height="790" font-family="Yu Gothic UI, Meiryo, Hiragino Sans, Noto Sans JP, sans-serif">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="790" rx="16" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-size="23" font-weight="700" fill="#0f172a">Build Your Own Samantha — 全体構想図</text>
+  <text x="40" y="66" font-size="12.5" fill="#475569">今出で生まれ、世界で育つサマンサ｜最終決定権は常に人間にあり、ROS 2が各器官を結ぶ。</text>
+  <text x="40" y="85" font-size="11.5" fill="#64748b">単体検証済みの機能と、将来の統合構想を色・線種・注記で明確に区別しています。</text>
+
+  <!-- Legend (2 rows x 2 columns, includes red safety path) -->
+  <rect x="600" y="14" width="480" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="616" y="33" font-size="11" font-weight="700" fill="#334155">凡例（色＋線種による実証・安全区分）</text>
+  <!-- Row 1 -->
+  <line x1="616" y1="54" x2="648" y2="54" stroke="#0f766e" stroke-width="3"/>
+  <text x="656" y="58" font-size="11.5" fill="#0f766e" font-weight="600">単体・部分検証済</text>
+  <line x1="840" y1="54" x2="872" y2="54" stroke="#b45309" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <text x="880" y="58" font-size="11.5" fill="#b45309" font-weight="600">実験中（検証継続）</text>
+  <!-- Row 2 -->
+  <line x1="616" y1="77" x2="648" y2="77" stroke="#be123c" stroke-width="3"/>
+  <text x="656" y="81" font-size="11.5" fill="#be123c" font-weight="600">独立安全制御経路</text>
+  <line x1="840" y1="77" x2="872" y2="77" stroke="#64748b" stroke-width="2.2" stroke-dasharray="2,4"/>
+  <text x="880" y="81" font-size="11.5" fill="#475569" font-weight="600">将来統合・将来構想</text>
+
+  <!-- TOP: HUMAN -->
+  <rect x="290" y="114" width="540" height="78" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <rect x="306" y="124" width="144" height="22" rx="11" fill="#1d4ed8"/>
+  <text x="378" y="139" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">最終的な意思決定者</text>
+  <text x="560" y="142" font-size="19" font-weight="700" fill="#1e3a8a" text-anchor="middle">人間（本人）</text>
+  <text x="560" y="168" font-size="13" font-weight="600" fill="#1e40af" text-anchor="middle">意思 ・ 選択 ・ 承認 ・ 拒否 ・ 停止 ・ 選び直し</text>
+  <text x="560" y="185" font-size="11" fill="#3b82f6" text-anchor="middle">AIは候補提示と支援のみ。時間経過を承認扱いにせず、常に本人の意思を待つ。</text>
+
+  <!-- ROW 2: SENSORY & SAFETY -->
+  <rect x="40" y="228" width="330" height="122" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="58" y="252" font-size="14" font-weight="700" fill="#115e59">感覚器官（入力）</text>
+  <rect x="56" y="264" width="144" height="32" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="128" y="284" font-size="11.5" fill="#0f766e" font-weight="600" text-anchor="middle">キーボード（単体済）</text>
+  <rect x="210" y="264" width="144" height="32" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="282" y="284" font-size="11.5" fill="#b45309" font-weight="600" text-anchor="middle">マイク・音声（実験中）</text>
+  <rect x="56" y="304" width="144" height="32" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="128" y="324" font-size="11.5" fill="#b45309" font-weight="600" text-anchor="middle">カメラ・眉（実験中）</text>
+  <rect x="210" y="304" width="144" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="2,4"/>
+  <text x="282" y="324" font-size="11.5" fill="#475569" font-weight="600" text-anchor="middle">外部スイッチ（構想）</text>
+
+  <rect x="750" y="228" width="330" height="122" rx="12" fill="#fff1f2" stroke="#be123c" stroke-width="2.4"/>
+  <text x="768" y="252" font-size="14" font-weight="700" fill="#9f1239">安全制御（独立監視層）</text>
+  <text x="768" y="274" font-size="12" fill="#881337">・本人確認ゲート（v0.1.1 単体検証済）</text>
+  <text x="768" y="294" font-size="12" fill="#881337">・独立停止・取消（あらゆる工程より最優先）</text>
+  <text x="768" y="314" font-size="12" fill="#881337">・心拍・切断監視によるフェイルセーフ停止</text>
+  <text x="768" y="334" font-size="11.5" fill="#9f1239" font-weight="600">医療機器・緊急通報装置ではありません</text>
+
+  <!-- CENTER: ROS 2 -->
+  <rect x="120" y="384" width="880" height="76" rx="14" fill="#0f766e" stroke="#134e4a" stroke-width="2.5"/>
+  <rect x="138" y="396" width="148" height="22" rx="11" fill="#ccfbf1"/>
+  <text x="212" y="411" font-size="10.5" font-weight="700" fill="#115e59" text-anchor="middle">第1号・単体検証済</text>
+  <text x="580" y="418" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">ROS 2 — デジタル神経系</text>
+  <text x="560" y="443" font-size="12.5" fill="#ccfbf1" text-anchor="middle">各器官を結ぶ共通通信基盤 ｜ LOCALHOST原則 ｜ Domain分離 ｜ UTF-8 / JSONトピック（/samantha/*）</text>
+
+  <!-- ROW 4: BRAIN, MEMORY, DOMINO -->
+  <rect x="40" y="496" width="320" height="106" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="58" y="520" font-size="14" font-weight="700" fill="#92400e">頭脳（思考・言語）</text>
+  <text x="58" y="542" font-size="12" fill="#78350f">・ローカルAI優先：Ollama・Qwen3・Liquid AI等</text>
+  <text x="58" y="562" font-size="12" fill="#78350f">・クラウドAI（任意）：Gemini API / Live</text>
+  <text x="58" y="584" font-size="11.2" fill="#92400e">実験中 — 候補生成のみ。承認なしに実行しない。</text>
+
+  <rect x="390" y="496" width="340" height="106" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="408" y="520" font-size="14" font-weight="700" fill="#92400e">記憶（本人管理の個人コンテキスト）</text>
+  <text x="408" y="542" font-size="12" fill="#78350f">・端末内で本人が管理する文脈・方言ノート</text>
+  <text x="408" y="562" font-size="12" fill="#78350f">・読み取り専用参照。その場の否定・訂正を優先</text>
+  <text x="408" y="584" font-size="11.2" fill="#92400e">実験中 — 個人情報は公開リポジトリに含めない。</text>
+
+  <rect x="760" y="496" width="320" height="106" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="778" y="520" font-size="14" font-weight="700" fill="#115e59">順序制御 — Samantha Domino</text>
+  <text x="778" y="542" font-size="12" fill="#134e4a">・決定論的な状態機械と安全インターロック</text>
+  <text x="778" y="562" font-size="12" fill="#134e4a">・保留・戻る・選び直し・旧承認拒否・再開</text>
+  <text x="778" y="584" font-size="11.2" fill="#0f766e" font-weight="600">模擬21工程検証済（実器官との統合は将来）</text>
+
+  <!-- ROW 5 -->
+  <rect x="40" y="636" width="248" height="116" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="56" y="660" font-size="13.5" font-weight="700" fill="#92400e">意思伝達支援</text>
+  <text x="56" y="679" font-size="13" font-weight="700" fill="#b45309">Samantha One Button</text>
+  <text x="56" y="701" font-size="11.5" fill="#78350f">・断片入力→AI候補提示</text>
+  <text x="56" y="719" font-size="11.5" fill="#78350f">・1スイッチで選択・訂正・拒否</text>
+  <text x="56" y="738" font-size="11" fill="#92400e">実験中（全体統合は将来構想）</text>
+
+  <rect x="304" y="636" width="248" height="116" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="320" y="660" font-size="13.5" font-weight="700" fill="#92400e">音声対話</text>
+  <text x="320" y="679" font-size="13" font-weight="700" fill="#b45309">Samantha Call</text>
+  <text x="320" y="701" font-size="11.5" fill="#78350f">・ローカル呼びかけ待機</text>
+  <text x="320" y="719" font-size="11.5" fill="#78350f">・マイク排他制御と安全な引渡し</text>
+  <text x="320" y="738" font-size="11" fill="#92400e">実験中（対話引渡し統合は将来）</text>
+
+  <rect x="568" y="636" width="248" height="116" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="584" y="660" font-size="13.5" font-weight="700" fill="#92400e">創作・作業器官</text>
+  <text x="584" y="681" font-size="11.5" fill="#0f766e" font-weight="600">・音楽／画像ノード：単体検証済</text>
+  <text x="584" y="701" font-size="11.5" fill="#78350f">・文章・PC操作支援：実験中</text>
+  <text x="584" y="720" font-size="11.5" fill="#475569">・Domino 実機統合：将来構想</text>
+  <text x="584" y="738" font-size="11" fill="#92400e">状態：単体検証済／統合は将来</text>
+
+  <rect x="832" y="636" width="248" height="116" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4"/>
+  <text x="848" y="660" font-size="13.5" font-weight="700" fill="#334155">将来の拡張</text>
+  <text x="848" y="683" font-size="11.5" fill="#475569">・既存の自立支援ソフト連携</text>
+  <text x="848" y="703" font-size="11.5" fill="#475569">・家電・外部機器（Matter等）</text>
+  <text x="848" y="723" font-size="11.5" fill="#475569">・世界の参加者による器官追加</text>
+  <text x="848" y="740" font-size="11" fill="#64748b">状態：将来統合・将来構想</text>
+
+  <!-- ARROWS -->
+  <path d="M 380 192 L 220 226" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow-teal)"/>
+  <path d="M 740 192 L 900 226" fill="none" stroke="#be123c" stroke-width="2.6" marker-end="url(#arrow-red)" marker-start="url(#arrow-red)"/>
+  <path d="M 220 350 L 220 382" fill="none" stroke="#0f766e" stroke-width="2.4" marker-end="url(#arrow-teal)"/>
+  <path d="M 900 350 L 900 382" fill="none" stroke="#be123c" stroke-width="2.6" marker-end="url(#arrow-red)" marker-start="url(#arrow-red)"/>
+  <path d="M 560 192 L 560 382" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrow-amber)" marker-start="url(#arrow-amber)"/>
+  <rect x="466" y="272" width="188" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="560" y="288" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">候補提示と本人の選択</text>
+
+  <path d="M 200 460 L 200 494" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="6,3" marker-end="url(#arrow-amber)" marker-start="url(#arrow-amber)"/>
+  <path d="M 560 460 L 560 494" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="6,3" marker-end="url(#arrow-amber)" marker-start="url(#arrow-amber)"/>
+  <path d="M 920 460 L 920 494" fill="none" stroke="#0f766e" stroke-width="2.4" marker-end="url(#arrow-teal)" marker-start="url(#arrow-teal)"/>
+
+  <path d="M 164 602 L 164 634" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrow-amber)"/>
+  <path d="M 428 602 L 428 634" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4" marker-end="url(#arrow-slate)"/>
+  <path d="M 692 602 L 692 634" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4" marker-end="url(#arrow-slate)"/>
+  <path d="M 956 602 L 956 634" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="2,4" marker-end="url(#arrow-slate)"/>
+
+  <!-- Footer -->
+  <text x="40" y="776" font-size="11" fill="#64748b">AI to Washi — Samantha Project ｜ 愛媛県今出 ｜ 2026-12-28 ｜ 非商用個人研究（試作研究であり医療機器ではありません）</text>
+</svg>
