@@ -1,6 +1,6 @@
 # Issue #1: The Digital Nervous System — Your First ROS 2 Connection
 
-**[日本語版はこちら (Japanese Version)](README.ja.md)**
+**[日本語版はこちら (Japanese Version)](README.ja.md)** · **Release**: [`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)
 
 > *Build Your Own Samantha — Born in Imazu, nurtured by the world.*
 

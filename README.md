@@ -30,11 +30,11 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the interactive Mermaid v
 
 ---
 
-## 2. Inaugural Issue #1 (Built & Verified / Ready for Public Release): The Digital Nervous System
+## 2. Inaugural Issue #1 (Published — [`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)): The Digital Nervous System
 
 **Theme**: *The Digital Nervous System — Your First ROS 2 Connection*
 
-Start here: [`issues/01-nervous-system/README.md`](issues/01-nervous-system/README.md) ([日本語版](issues/01-nervous-system/README.ja.md))
+Start here: [`issues/01-nervous-system/README.md`](issues/01-nervous-system/README.md) ([日本語版](issues/01-nervous-system/README.ja.md)) · **Release**: [`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)
 
 - Pure Python stdlib + ROS 2 (`rclpy`, `std_msgs`) — **zero GUI, zero camera/mic, zero paid API**
 - `env_check.py`: Diagnose Python, UTF-8 stdio, `LOCALHOST` scope, and ROS 2 node lifecycle
@@ -52,7 +52,7 @@ Start here: [`issues/01-nervous-system/README.md`](issues/01-nervous-system/READ
 
 | Issue | Theme | Lab Research Status | GitHub Release Status |
 |---|---|---|---|
-| **#1** | **ROS 2 — The Digital Nervous System** | **Built & Verified (Win 11)** | **Ready for Release (`issues/01-nervous-system/`)** |
+| **#1** | **ROS 2 — The Digital Nervous System** | **Built & Verified (Win 11)** | **Published ([`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01) · [`issues/01-nervous-system/`](issues/01-nervous-system/))** |
 | **#2** | **Local AI Comparative Study — Ollama, Liquid AI, etc.** | **Upcoming Study** | **Next Preview (Not Yet Published)** |
 | #3 | Keyboard Input & Human Confirmation Gate | Unit Verified in Lab | Not Yet Published |
 | #4 | ROS 2 + LLM & Samantha One Button | Experimental in Lab | Not Yet Published |

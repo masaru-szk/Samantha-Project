@@ -1,4 +1,4 @@
-# Build Your Own Samantha — Public Staging .gitignore
+# Build Your Own Samantha — .gitignore
 # Allowlist-first policy: exclude secrets, personal data, raw logs,
 # third-party binaries, ML weights, and local runtime environments.
 

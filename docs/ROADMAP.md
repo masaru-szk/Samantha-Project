@@ -15,7 +15,7 @@
 ### Mermaid Summary
 
 > **Status Distinction（研究実証状況と GitHub 公開状況の区別）**:
-> - **Issue #1 (Teal solid fill)**: Built & verified locally / **Ready for GitHub publication** (not yet pushed)
+> - **Issue #1 (Teal solid fill)**: **Published on GitHub** ([`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01))
 > - **Issue #2 (Amber highlighted dashed)**: **Next Preview** — Local AI Comparative Study (upcoming benchmark, not yet published)
 > - **Teal solid outline (#3, #5, #8)**: Unit or mock verified in local lab research (**Not yet published on GitHub**)
 > - **Amber dashed outline (#4, #6, #7, #9)**: Experimental in local lab research (**Not yet published on GitHub**)
@@ -23,7 +23,7 @@
 
 ```mermaid
 flowchart LR
-    I1["#1 ROS 2: Digital Nervous System<br/>Built & Verified / Ready for Release"] --> I2["#2 NEXT PREVIEW: Local AI Study<br/>Ollama • Liquid AI etc."]
+    I1["#1 ROS 2: Digital Nervous System<br/>Published (v0.1.0-issue01)"] --> I2["#2 NEXT PREVIEW: Local AI Study<br/>Ollama • Liquid AI etc."]
     I2 --> I3["#3 Keyboard & Confirmation Gate<br/>Lab Unit Verified / Unpublished"]
     I3 --> I4["#4 ROS 2 + LLM & One Button<br/>Lab Experimental / Unpublished"]
     I4 --> I5["#5 Samantha Domino<br/>Lab Mock Verified / Unpublished"]
@@ -52,7 +52,7 @@ flowchart LR
 
 | Issue | Theme (EN) | テーマ（日本語） | Lab Research Status | GitHub Publication Status | Goal & Standalone Value |
 |---|---|---|---|---|---|
-| **#1** | **ROS 2 — The Digital Nervous System** | **ROS 2 — デジタル神経系** | **Built & Verified (Win 11)** | **Ready for Release（公開準備中）** | Send and receive multilingual UTF-8 text between independent Python processes over local ROS 2 without GUI or paid APIs. |
+| **#1** | **ROS 2 — The Digital Nervous System** | **ROS 2 — デジタル神経系** | **Built & Verified (Win 11)** | **Published（公開済・[`v0.1.0-issue01`](https://github.com/masaru-szk/Samantha-Project/releases/tag/v0.1.0-issue01)）** | Send and receive multilingual UTF-8 text between independent Python processes over local ROS 2 without GUI or paid APIs. |
 | **#2** | **Local AI Comparative Study (Ollama, Liquid AI, etc.)** | **ローカルAI比較研究 — Ollama・Liquid AIなど** | **Next Study（これから測定）** | **Next Preview（次回予告・未公開）** | Benchmark lightweight local models on an everyday PC for response speed, RAM usage, Japanese/dialect comprehension, and fragmented-intent reconstruction. |
 | **#3** | **Keyboard Input & Human Confirmation Gate** | **キーボード入力・本人確認ゲート** | Unit Verified in Lab | Not Yet Published（未公開） | Combine clean text input with a fail-closed human approval/rejection/timeout gate (fixing pre-input buffering prior to release). |
 | **#4** | **ROS 2 + LLM & Samantha One Button** | **ROS 2とLLM・Samantha One Button** | Experimental in Lab | Not Yet Published（未公開） | Connect local-first LLMs over ROS 2 to turn short input fragments into human-selectable candidates using a single switch or key. |
